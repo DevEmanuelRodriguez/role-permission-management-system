@@ -1,8 +1,8 @@
 # 🔐 Role & Permission Management System
 
-Java desktop application that implements user authentication and role-based access control.
+Java-based desktop application that implements user authentication and role-based access control (RBAC).
 
-The system allows managing users, roles, and permissions, simulating real-world access control mechanisms used in enterprise applications.
+The system allows managing users, roles, and permissions, simulating real-world security mechanisms used in enterprise applications.
 
 ---
 
@@ -12,8 +12,18 @@ The system allows managing users, roles, and permissions, simulating real-world 
 * Role-based access control
 * User management
 * Permission assignment
-* Database persistence
-* Desktop interface with Swing
+* Credential validation
+* Desktop graphical interface
+
+---
+
+## 🔐 Authentication & Authorization
+
+* Users must log in to access the system
+* Credentials are validated against stored data
+* Each user is assigned a role
+* System behavior changes depending on user permissions
+* Invalid login attempts trigger error messages
 
 ---
 
@@ -21,29 +31,48 @@ The system allows managing users, roles, and permissions, simulating real-world 
 
 * Java 8+
 * Swing (GUI)
-* MySQL *(if applicable)*
-* JPA *(if applicable)*
+* MySQL 
+* JPA 
 
 ---
 
-## 🧠 Key Concepts
+## 🏗️ Architecture
 
-* Authentication (login system)
-* Authorization (roles & permissions)
-* Separation of concerns
-* Data persistence
+The application follows a layered architecture:
 
----
+* `igu/` → User interface (Swing)
+* `logica/` → Business logic (authentication & authorization)
+* `persistencia/` → Data access layer
 
-## ⚙️ Setup
-
-1. Clone the repository
-2. Configure database connection
-3. Run the project from your IDE
+This structure improves maintainability and separation of concerns.
 
 ---
 
+## ⚙️ Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/DevEmanuelRodriguez/role-permission-management-system.git
+```
+
+### 2. Configure database
+
+Update database credentials in configuration files if needed.
+
+### 3. Run the application
+
+Open the project in IntelliJ or NetBeans and execute the main class.
+
+---
 
 ## 📌 Notes
 
-This project demonstrates fundamental security concepts such as authentication and role-based authorization in a desktop environment.
+This project demonstrates key backend-related concepts such as authentication and authorization, adapted to a desktop environment.
+
+---
+
+## 👨‍💻 Author
+
+Emanuel Rodriguez
+GitHub: https://github.com/DevEmanuelRodriguez
